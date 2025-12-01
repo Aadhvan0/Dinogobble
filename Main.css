@@ -1,0 +1,94 @@
+@keyframes glideToCenter {
+    from {
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #000000;
+    flex-direction: column;
+}
+
+canvas {
+    border: 3px ridge #ffffff;
+    border-style: groove;
+    border-radius: 25px;
+    box-shadow: 0 0 10px #ffffff;
+    animation: glideToCenter 1s ease-out; /* Apply animation to canvas */
+    display: block;
+    margin: auto;
+    background-image: url('Background.png'); /* Set background image */
+    background-size: cover; /* Ensure the image covers the canvas */
+    background-position: center; /* Center the image */
+    background-repeat: no-repeat; /* Prevent repeating */
+}
+
+#gameCanvas {
+    animation: glideToCenter 1s ease-out; /* Apply animation to canvas */
+}
+
+#scoreDisplay, #timerDisplay, #finalScoreDisplay {
+    color: #ffffff;
+    font-size: 24px;
+    margin-top: 10px;
+}
+
+#finalScoreDisplay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    animation: glideToCenter 1s ease-out;
+    padding: 20px;
+    border: 3px solid #ffffff;
+    border-radius: 10px;
+    background-color: rgba(0, 0, 0, 0.8);
+    text-align: center;
+}
+
+#restartButton {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 10px 20px;
+    font-size: 18px;
+    background-color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    display: none;
+}
+
+#introDisplay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #ff7b00;
+    background-color: rgba(0, 0, 0, 0.8);
+    padding: 20px;
+    border: 3px solid #793a00;
+    border-radius: 10px;
+    text-align: center;
+    display: none;
+}
+
+#introDisplay button {
+    padding: 10px 20px;
+    font-size: 18px;
+    background-color: #ff0000;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game</title>
+    <link rel="stylesheet" type="text/css" href="Main.css">
+    <script src="Main.js" defer></script>
+</head>
+<body>
+    <canvas id="gameCanvas" width="1500" height="600"></canvas>
+    <div id="scoreDisplay">Score: 0</div>
+    aaa    <div id="introDisplay"></div> <!-- Add this line -->
+    <div id="timerDisplay">Time: 60</div>
+    <div id="finalScoreDisplay" style="display: none;">Final Score: 0</div>
+    <button id="restartButton" style="display: none;">Restart</button>
+    <audio id="shootSound" src="shoot.mp3" preload="auto"></audio>
+    <audio id="hitSound" src="hit.mp3" preload="auto"></audio>
+</body>
+</html>
